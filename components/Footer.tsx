@@ -1,10 +1,10 @@
 import React from 'react';
-import { Apple } from 'lucide-react';
+import { Apple, Coffee } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '@/context/AuthContext';
 import { SocialLinks } from '@/components/SocialLinks';
 import { GooglePlayIcon } from '@/components/icons/GooglePlayIcon';
-import { APP_STORE_URL, GOOGLE_PLAY_URL } from '@/constants/appLinks';
+import { APP_STORE_URL, BUY_ME_A_COFFEE_URL, GOOGLE_PLAY_URL } from '@/constants/appLinks';
 
 export const Footer: React.FC = () => {
   const { user } = useAuth();
@@ -39,6 +39,15 @@ export const Footer: React.FC = () => {
                 className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-steam-border bg-steam-card text-steam-tertiary transition-colors hover:border-steam-accent/40 hover:bg-steam-hover hover:text-steam-accent"
               >
                 <GooglePlayIcon size={18} className="shrink-0" />
+              </a>
+              <a
+                href={BUY_ME_A_COFFEE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-10 items-center gap-2 rounded-xl border border-steam-accent/30 bg-steam-accent/10 px-4 text-sm font-semibold text-steam-text transition-colors hover:border-steam-accent/60 hover:bg-steam-accent/20 focus-visible:outline-steam-accent"
+              >
+                <Coffee size={18} className="text-steam-accent" aria-hidden />
+                Buy me a coffee
               </a>
             </div>
           </div>
